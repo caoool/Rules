@@ -75,3 +75,6 @@ DOMAIN-SUFFIX,huaweicloud.com
 DOMAIN-SUFFIX,kuaishou.com
 DOMAIN-SUFFIX,douyin.com
 DOMAIN-SUFFIX,xiaohongshu.com
+
+# Cloud downloads on rotating CDN endpoints
+DOMAIN-SUFFIX,mypikpak.net
