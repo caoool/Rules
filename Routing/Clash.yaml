@@ -286,6 +286,13 @@ rule-providers:
     url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/IP%20Direct.yaml
     path: ./rule_provider/gh_IP_Direct.yaml
     interval: 86400
+  Custom Rules:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Custom/Custom%20Rules.list
+    path: ./rule_provider/gh_Custom_Rules.list
+    interval: 86400
 
 rules:
   - RULE-SET,Direct Priority,DIRECT
@@ -329,4 +336,5 @@ rules:
   - RULE-SET,LAN,DIRECT
   - RULE-SET,Domestic Geo,Domestic
   - RULE-SET,IP Direct,DIRECT
+  - RULE-SET,Custom Rules,Custom Rules
   - MATCH,Others

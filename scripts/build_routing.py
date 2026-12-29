@@ -43,6 +43,7 @@ ORDER = [
     ('LAN', 'DIRECT', False),
     ('Domestic Geo', 'Domestic', False),
     ('IP Direct', 'DIRECT', False),
+    ('Custom Rules', 'Custom Rules', True),
 ]
 assert len(set(n for n, _, _ in ORDER)) == len(ORDER)
 def url(name, surge):
@@ -57,6 +58,7 @@ def url(name, surge):
         'P2P': 'P2P/' + ('Surge.list' if surge else 'Mihomo.list'),
         'Special': 'P2P/Special' + suffix,
         'Source': 'Source/Source.list',
+        'Custom Rules': 'Custom/Custom Rules.list',
         'Domestic Allow': 'Domestic/Allow.list',
         'Domestic Priority': 'Domestic/Priority.list',
     }.get(name)
