@@ -27,12 +27,26 @@ rule-providers:
     url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Siri.yaml
     path: ./rule_provider/gh_Siri.yaml
     interval: 86400
-  Custom Rules:
+  Custom Direct:
     type: http
     behavior: classical
     format: text
-    url: https://raw.githubusercontent.com/caoool/Rules/main/Custom/Custom%20Rules.list
-    path: ./rule_provider/gh_Custom_Rules.list
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Custom/Custom%20Direct.list
+    path: ./rule_provider/gh_Custom_Direct.list
+    interval: 86400
+  Custom Proxy:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Custom/Custom%20Proxy.list
+    path: ./rule_provider/gh_Custom_Proxy.list
+    interval: 86400
+  Custom Alt:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Custom/Custom%20Alt.list
+    path: ./rule_provider/gh_Custom_Alt.list
     interval: 86400
   Source:
     type: http
@@ -299,7 +313,9 @@ rules:
   - RULE-SET,P2P,DIRECT
   - RULE-SET,Proxy Priority,Proxy
   - RULE-SET,Siri,Siri
-  - RULE-SET,Custom Rules,Custom Rules
+  - RULE-SET,Custom Direct,Custom Direct
+  - RULE-SET,Custom Proxy,Custom Proxy
+  - RULE-SET,Custom Alt,Custom Alt
   - RULE-SET,Source,Source
   - RULE-SET,Domestic Allow,Domestic
   - RULE-SET,AdBlock,AdBlock

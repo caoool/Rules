@@ -1,11 +1,10 @@
 # 公共分流规则
 
-[Surge 片段](Surge.conf) 和 [Clash 片段](Clash.yaml) 给出相同顺序的 42 组公共规则。两份片段不含节点、订阅密钥或设备专用路由，单独使用不能启动客户端。应用前先在本地定义同名策略组，将设备专属路由排在公共规则之前。更新间隔为 86400 秒。
+[Surge 片段](Surge.conf) 和 [Clash 片段](Clash.yaml) 给出相同顺序的 44 组公共规则。两份片段不含节点、订阅密钥或设备专用路由，单独使用不能启动客户端。应用前先在本地定义同名策略组，将设备专属路由排在公共规则之前。更新间隔为 86400 秒。
 
 ## 如何修改
 
-- [Custom Rules](../Custom/Custom%20Rules.list) 是三端共用的自定义规则集，紧挨 Source 之前。请将同名手选组也放在 Source 正上方。单独的自定义域名条目每行一条，例如 `DOMAIN-SUFFIX,dmit.io`。域名后缀包含主域和子域，策略由设备的 `Custom Rules` 手选组决定。更靠前的规则先命中时，这个组不会覆盖它们。只改这份列表即可随下次刷新生效。
-
+- 三端共用自定义列表，按 [Custom Direct](../Custom/Custom%20Direct.list) → [Custom Proxy](../Custom/Custom%20Proxy.list) → [Custom Alt](../Custom/Custom%20Alt.list) → Source 的顺序匹配。请将同名手选组也按这个顺序排列。每行一条规则，例如 `DOMAIN-SUFFIX,dmit.io` 同时匹配主域和子域，实际出口由对应手选组决定。空列表可以只留注释。只改列表内容即可随下次刷新生效。
 - 软件包、容器和模型下载改 [Source](../Source/Source.list)。大陆白名单和优先域名改 [Domestic](../Domestic/README.md)。外卖域名已经在 Priority 中。
 - Tracker 和端口改 [P2P](../P2P/README.md)。使用生成的 Special 版本以免按下载器进程直接放行。
 - 新增的高优先级直连、精确主机代理、Siri、国内地理位置规则分别维护在 Surge 的 [Direct Priority](../Surge/Surge%203/Provider/Direct%20Priority.list)、[Proxy Priority](../Surge/Surge%203/Provider/Proxy%20Priority.list)、[Siri](../Surge/Surge%203/Provider/Siri.list)、[Domestic Geo](../Surge/Surge%203/Provider/Domestic%20Geo.list)。脚本同步生成 Clash 对应文件。保留精确代理规则在 Special 之前，避免子域名随主机一起改道。
