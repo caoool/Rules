@@ -22,6 +22,7 @@ ORDER = [
     ('P2P', 'DIRECT', True),
     ('Proxy Priority', 'Proxy', False),
     ('Siri', 'Siri', True),
+    ('Custom Rules', 'Custom Rules', True),
     ('Source', 'Source', True),
     ('Domestic Allow', 'Domestic', True),
     ('AdBlock', 'AdBlock', True),
@@ -43,7 +44,6 @@ ORDER = [
     ('LAN', 'DIRECT', False),
     ('Domestic Geo', 'Domestic', False),
     ('IP Direct', 'DIRECT', False),
-    ('Custom Rules', 'Custom Rules', True),
 ]
 assert len(set(n for n, _, _ in ORDER)) == len(ORDER)
 def url(name, surge):

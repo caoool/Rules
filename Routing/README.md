@@ -4,7 +4,7 @@
 
 ## 如何修改
 
-- [Custom Rules](../Custom/Custom%20Rules.list) 是三端共用的最后一个规则集，位于 FINAL 或 MATCH 之前。单独的自定义域名条目每行一条，例如 `DOMAIN-SUFFIX,dmit.io`。域名后缀包含主域和子域，策略由设备的 `Custom Rules` 手选组决定。更靠前的规则先命中时，这个组不会覆盖它们。只改这份列表即可随下次刷新生效。
+- [Custom Rules](../Custom/Custom%20Rules.list) 是三端共用的自定义规则集，紧挨 Source 之前。请将同名手选组也放在 Source 正上方。单独的自定义域名条目每行一条，例如 `DOMAIN-SUFFIX,dmit.io`。域名后缀包含主域和子域，策略由设备的 `Custom Rules` 手选组决定。更靠前的规则先命中时，这个组不会覆盖它们。只改这份列表即可随下次刷新生效。
 
 - 软件包、容器和模型下载改 [Source](../Source/Source.list)。大陆白名单和优先域名改 [Domestic](../Domestic/README.md)。外卖域名已经在 Priority 中。
 - Tracker 和端口改 [P2P](../P2P/README.md)。使用生成的 Special 版本以免按下载器进程直接放行。
