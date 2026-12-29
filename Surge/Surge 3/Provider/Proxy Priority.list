@@ -1,0 +1,2 @@
+# Only the exact download host takes priority over Special.
+DOMAIN,dl.google.com

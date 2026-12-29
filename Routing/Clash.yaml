@@ -1,0 +1,332 @@
+rule-providers:
+  Direct Priority:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Direct%20Priority.yaml
+    path: ./rule_provider/gh_Direct_Priority.yaml
+    interval: 86400
+  P2P:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/caoool/Rules/main/P2P/Mihomo.list
+    path: ./rule_provider/gh_P2P.list
+    interval: 86400
+  Proxy Priority:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Proxy%20Priority.yaml
+    path: ./rule_provider/gh_Proxy_Priority.yaml
+    interval: 86400
+  Siri:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Siri.yaml
+    path: ./rule_provider/gh_Siri.yaml
+    interval: 86400
+  Source:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Source/Source.list
+    path: ./rule_provider/gh_Source.list
+    interval: 86400
+  Domestic Allow:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Domestic/Allow.list
+    path: ./rule_provider/gh_Domestic_Allow.list
+    interval: 86400
+  AdBlock:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/AdBlock.yaml
+    path: ./rule_provider/gh_AdBlock.yaml
+    interval: 86400
+  Special:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/P2P/Special.yaml
+    path: ./rule_provider/gh_Special.yaml
+    interval: 86400
+  Domestic Priority:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Domestic/Priority.list
+    path: ./rule_provider/gh_Domestic_Priority.list
+    interval: 86400
+  AI Suite:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/AI%20Suite.yaml
+    path: ./rule_provider/gh_AI_Suite.yaml
+    interval: 86400
+  Netflix:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Media/Netflix.yaml
+    path: ./rule_provider/gh_Netflix.yaml
+    interval: 86400
+  Disney Plus:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Media/Disney%20Plus.yaml
+    path: ./rule_provider/gh_Disney_Plus.yaml
+    interval: 86400
+  YouTube:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Grouped/YouTube.yaml
+    path: ./rule_provider/gh_YouTube.yaml
+    interval: 86400
+  Max:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Media/Max.yaml
+    path: ./rule_provider/gh_Max.yaml
+    interval: 86400
+  Spotify:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Media/Spotify.yaml
+    path: ./rule_provider/gh_Spotify.yaml
+    interval: 86400
+  NSFW:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/tanmoumou252/NSFWruleset/main/NSFW.yaml
+    path: ./rule_provider/gh_NSFW.yaml
+    interval: 86400
+  Asian TV:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Grouped/Asian%20TV.yaml
+    path: ./rule_provider/gh_Asian_TV.yaml
+    interval: 86400
+  Global TV:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Grouped/Global%20TV.yaml
+    path: ./rule_provider/gh_Global_TV.yaml
+    interval: 86400
+  CN Mainland TV:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Grouped/CN%20Mainland%20TV.yaml
+    path: ./rule_provider/gh_CN_Mainland_TV.yaml
+    interval: 86400
+  Telegram:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Telegram.yaml
+    path: ./rule_provider/gh_Telegram.yaml
+    interval: 86400
+  Crypto:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Crypto.yaml
+    path: ./rule_provider/gh_Crypto.yaml
+    interval: 86400
+  Discord:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Discord.yaml
+    path: ./rule_provider/gh_Discord.yaml
+    interval: 86400
+  Google FCM:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Google%20FCM.yaml
+    path: ./rule_provider/gh_Google_FCM.yaml
+    interval: 86400
+  Microsoft:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Microsoft.yaml
+    path: ./rule_provider/gh_Microsoft.yaml
+    interval: 86400
+  PayPal:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/PayPal.yaml
+    path: ./rule_provider/gh_PayPal.yaml
+    interval: 86400
+  Scholar:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Scholar.yaml
+    path: ./rule_provider/gh_Scholar.yaml
+    interval: 86400
+  Speedtest:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Speedtest.yaml
+    path: ./rule_provider/gh_Speedtest.yaml
+    interval: 86400
+  Steam:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Steam.yaml
+    path: ./rule_provider/gh_Steam.yaml
+    interval: 86400
+  TikTok:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/TikTok.yaml
+    path: ./rule_provider/gh_TikTok.yaml
+    interval: 86400
+  Apple TV:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Grouped/Apple%20TV.yaml
+    path: ./rule_provider/gh_Apple_TV.yaml
+    interval: 86400
+  Apple Push:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Apple%20Push.yaml
+    path: ./rule_provider/gh_Apple_Push.yaml
+    interval: 86400
+  Apple:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Apple.yaml
+    path: ./rule_provider/gh_Apple.yaml
+    interval: 86400
+  miHoYo:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/miHoYo.yaml
+    path: ./rule_provider/gh_miHoYo.yaml
+    interval: 86400
+  PROXY:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Proxy.yaml
+    path: ./rule_provider/gh_PROXY.yaml
+    interval: 86400
+  Domestic:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Domestic.yaml
+    path: ./rule_provider/gh_Domestic.yaml
+    interval: 86400
+  Domestic Supplement:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/Clash/non_ip/domestic.txt
+    path: ./rule_provider/gh_Domestic_Supplement.list
+    interval: 86400
+  Domestic IPs:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Domestic%20IPs.yaml
+    path: ./rule_provider/gh_Domestic_IPs.yaml
+    interval: 86400
+  ASN.China:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.yaml
+    path: ./rule_provider/gh_ASN.China.yaml
+    interval: 86400
+  LAN:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/LAN.yaml
+    path: ./rule_provider/gh_LAN.yaml
+    interval: 86400
+  Domestic Geo:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/Domestic%20Geo.yaml
+    path: ./rule_provider/gh_Domestic_Geo.yaml
+    interval: 86400
+  IP Direct:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/caoool/Rules/main/Clash/Provider/IP%20Direct.yaml
+    path: ./rule_provider/gh_IP_Direct.yaml
+    interval: 86400
+
+rules:
+  - RULE-SET,Direct Priority,DIRECT
+  - RULE-SET,P2P,DIRECT
+  - RULE-SET,Proxy Priority,Proxy
+  - RULE-SET,Siri,Siri
+  - RULE-SET,Source,Source
+  - RULE-SET,Domestic Allow,Domestic
+  - RULE-SET,AdBlock,AdBlock
+  - RULE-SET,Special,DIRECT
+  - RULE-SET,Domestic Priority,Domestic
+  - RULE-SET,AI Suite,AI Suite
+  - RULE-SET,Netflix,Netflix
+  - RULE-SET,Disney Plus,Disney Plus
+  - RULE-SET,YouTube,YouTube
+  - RULE-SET,Max,Max
+  - RULE-SET,Spotify,Spotify
+  - RULE-SET,NSFW,NSFW
+  - RULE-SET,Asian TV,Asian TV
+  - RULE-SET,Global TV,Global TV
+  - RULE-SET,CN Mainland TV,CN Mainland TV
+  - RULE-SET,Telegram,Telegram
+  - RULE-SET,Crypto,Crypto
+  - RULE-SET,Discord,Discord
+  - RULE-SET,Google FCM,Google FCM
+  - RULE-SET,Microsoft,Microsoft
+  - RULE-SET,PayPal,PayPal
+  - RULE-SET,Scholar,Scholar
+  - RULE-SET,Speedtest,Speedtest
+  - RULE-SET,Steam,Steam
+  - RULE-SET,TikTok,TikTok
+  - RULE-SET,Apple TV,Apple TV
+  - RULE-SET,Apple Push,Apple Push
+  - RULE-SET,Apple,Apple Services
+  - RULE-SET,miHoYo,miHoYo
+  - RULE-SET,PROXY,Proxy
+  - RULE-SET,Domestic,Domestic
+  - RULE-SET,Domestic Supplement,Domestic
+  - RULE-SET,Domestic IPs,Domestic
+  - RULE-SET,ASN.China,Domestic
+  - RULE-SET,LAN,DIRECT
+  - RULE-SET,Domestic Geo,Domestic
+  - RULE-SET,IP Direct,DIRECT
+  - MATCH,Others

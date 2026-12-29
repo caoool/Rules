@@ -1,0 +1,3 @@
+# Match literal addresses only after service and domestic rules.
+HOSTNAME-TYPE,IPv4
+HOSTNAME-TYPE,IPv6

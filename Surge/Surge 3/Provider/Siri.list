@@ -1,0 +1,28 @@
+# Siri and Apple Intelligence
+# Apple network requirements: https://support.apple.com/en-us/101555
+# Community rules and Siri API supplement: https://www.v2ex.com/t/1241284
+
+# Siri and supporting services
+DOMAIN,gateway.icloud.com
+DOMAIN,seed.siri.apple.com
+DOMAIN,probe.icloud.com
+DOMAIN,metrics.icloud.com
+DOMAIN,guzzoni.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN,api-siri-prod.apple.com
+
+# Apple Intelligence / Private Cloud Compute
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,cp4.cloudflare.com
+
+# Relay / bootstrap
+DOMAIN,apple-relay.mask.apple-dns.net
+DOMAIN,mask-api.icloud.com
+DOMAIN,mask-api.fe2.apple-dns.net
+DOMAIN,apple-relay.akamaized.net
+DOMAIN,apple-carry-relay.cloudflare.com
+
+# Region determination
+DOMAIN,gspe1-ssl.ls.apple.com

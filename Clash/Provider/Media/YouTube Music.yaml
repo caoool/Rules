@@ -1,4 +1,5 @@
 payload:
   # > YouTube Music
+  - DOMAIN,music.youtube.com
   - PROCESS-NAME,com.google.android.apps.youtube.music
   - PROCESS-NAME,com.google.android.youtube.tvmusic

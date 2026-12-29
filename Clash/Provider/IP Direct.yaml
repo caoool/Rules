@@ -1,0 +1,3 @@
+payload:
+  # An empty rule hostname denotes a connection with no domain.
+  - DOMAIN-REGEX,^$

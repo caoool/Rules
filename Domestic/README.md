@@ -21,7 +21,7 @@ RULE-SET,https://raw.githubusercontent.com/caoool/Rules/main/Domestic/Allow.list
 RULE-SET,https://raw.githubusercontent.com/caoool/Rules/main/Domestic/Priority.list,Domestic,extended-matching
 
 # After the original Domestic domain list, before Domestic IPs
-RULE-SET,https://ruleset.skk.moe/List/non_ip/domestic.conf,Domestic,extended-matching
+RULE-SET,https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/non_ip/domestic.conf,Domestic,extended-matching
 ```
 
 ## Mihomo
@@ -48,7 +48,7 @@ rule-providers:
     type: http
     behavior: classical
     format: text
-    url: https://ruleset.skk.moe/Clash/non_ip/domestic.txt
+    url: https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/Clash/non_ip/domestic.txt
     path: ./rules/Domestic_Supplement.list
     interval: 86400
 rules:
