@@ -50,12 +50,13 @@ DOMAIN,jsr.io
 DOMAIN,npm.jsr.io
 
 # Python, pip, uv, Poetry and Conda
+DOMAIN,astral.sh
+DOMAIN,releases.astral.sh
 DOMAIN,pypi.org
 DOMAIN,test.pypi.org
 DOMAIN,pypi.python.org
 DOMAIN,files.pythonhosted.org
 DOMAIN,test-files.pythonhosted.org
-DOMAIN,pypi.tuna.tsinghua.edu.cn
 DOMAIN,pypi.mirrors.ustc.edu.cn
 DOMAIN,pypi.mirrors.aliyun.com
 DOMAIN,pypi.douban.com
