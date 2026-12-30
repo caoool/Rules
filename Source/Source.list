@@ -114,6 +114,33 @@ DOMAIN,mirrors.aliyun.com
 DOMAIN,mirrors.sjtug.sjtu.edu.cn
 DOMAIN,mirrors.bfsu.edu.cn
 
-# CachyOS and Arch Linux package mirrors
+# Linux software sources: Ubuntu, Arch Linux / AUR and CachyOS
+# Ubuntu APT archives, mirrors, security updates and release images
+DOMAIN-SUFFIX,archive.ubuntu.com
+DOMAIN,security.ubuntu.com
+DOMAIN,ports.ubuntu.com
+DOMAIN,old-releases.ubuntu.com
+DOMAIN,mirrors.ubuntu.com
+DOMAIN,archive.canonical.com
+DOMAIN,esm.ubuntu.com
+DOMAIN,packages.ubuntu.com
+DOMAIN,changelogs.ubuntu.com
+DOMAIN,keyserver.ubuntu.com
+DOMAIN,releases.ubuntu.com
+DOMAIN,cdimage.ubuntu.com
+DOMAIN,cloud-images.ubuntu.com
+
+# Ubuntu PPAs and Snap package downloads
+DOMAIN,ppa.launchpad.net
+DOMAIN,ppa.launchpadcontent.net
+DOMAIN-SUFFIX,launchpadlibrarian.net
+DOMAIN,api.snapcraft.io
+DOMAIN-SUFFIX,snapcraftcontent.com
+DOMAIN-SUFFIX,cdn.snapcraft.io
+DOMAIN,public.apps.ubuntu.com
+
+# Arch Linux, AUR and CachyOS
+DOMAIN,aur.archlinux.org
+DOMAIN,archive.archlinux.org
 DOMAIN,download.cachyos.org
 DOMAIN-SUFFIX,mirror.pkgbuild.com
